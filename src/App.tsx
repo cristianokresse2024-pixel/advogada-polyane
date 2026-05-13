@@ -215,11 +215,7 @@ function HeroSection() {
           >
             <div className="aspect-[4/5] rounded-t-full bg-brand-secondary/50 border-4 border-brand-accent overflow-hidden relative shadow-2xl">
               {/* Fallback image representing the lawyer. In reality, this should be an actual professional photo of Polyane */}
-              <img 
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800" 
-                alt="Dra. Polyane Mirella"
-                className="w-full h-full object-cover object-top opacity-90 mix-blend-overlay"
-              />
+              <div className="w-full h-full bg-gradient-to-br from-brand-secondary to-brand-primary opacity-90 mix-blend-overlay"></div>
               <div className="absolute inset-0 bg-gradient-to-t from-brand-primary via-transparent to-transparent"></div>
               
               {/* Trust Badge */}
@@ -323,11 +319,7 @@ function AboutSection() {
           >
             {/* Using a sophisticated office setting as placeholder */}
             <div className="aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl relative">
-              <img 
-                src="https://images.unsplash.com/photo-1593115057322-e94b59572847?auto=format&fit=crop&q=80&w=800" 
-                alt="Escritório de Advocacia"
-                className="w-full h-full object-cover"
-              />
+              <div className="w-full h-full bg-gradient-to-br from-brand-secondary to-brand-primary"></div>
               <div className="absolute inset-0 bg-brand-primary/10 mix-blend-multiply"></div>
             </div>
             
